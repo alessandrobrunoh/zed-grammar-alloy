@@ -1,0 +1,11 @@
+id = "alloy"
+name = "Alloy Support"
+version = "0.0.1"
+schema_version = 1
+authors = ["Alessandro Bruno <alessandro.brunoh@gmail.com>"]
+description = "Syntax highlighting support for Alloy"
+repository = "https://github.com/alessandrobrunoh/zed-grammar-alloy"
+
+[grammars.alloy]
+repository = "https://github.com/mattsre/tree-sitter-alloy"
+rev = "58d462b1cdb077682b130caa324f3822aeb00b8e"
