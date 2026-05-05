@@ -1,11 +1,23 @@
-id = "alloy"
-name = "Alloy Support"
+id = "alloy-support"
+name = "Alloy Language Support"
 version = "0.0.1"
 schema_version = 1
 authors = ["Alessandro Bruno <alessandro.brunoh@gmail.com>"]
-description = "Syntax highlighting support for Alloy"
-repository = "https://github.com/alessandrobrunoh/zed-grammar-alloy"
+description = "Syntax highlighting support for Alloy 6 and Grafana Alloy"
+repository = "https://github.com/bakaq/tree-sitter-alloy6"
 
-[grammars.alloy]
-repository = "https://github.com/mattsre/tree-sitter-alloy"
+[grammars.alloy6]
+repository = "https://github.com/bakaq/tree-sitter-alloy6"
+
+[grammars.grafana-alloy]
+repository = "https://github.com/grafana/tree-sitter-alloy"
+
+[languages.alloy6]
+grammar = "alloy6"
+extensions = ["als"]
+
+[languages.grafana-alloy]
+grammar = "grafana-alloy"
+extensions = ["alloy"]
+
 rev = "58d462b1cdb077682b130caa324f3822aeb00b8e"

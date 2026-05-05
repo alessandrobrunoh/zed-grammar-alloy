@@ -1,0 +1,13 @@
+// This is a basic Grafana Alloy configuration for testing purposes.
+// Now correctly highlighted as Grafana Alloy (.alloy)
+
+prometheus.scrape "your_application_metrics" {
+  targets    = [{"__address__" = "localhost:9090", "job" = "your-application-name"}]
+  forward_to = [prometheus.remote_write.default.receiver]
+}
+
+prometheus.remote_write "default" {
+  endpoint {
+    url = "http://localhost:9009/api/v1/write"
+  }
+}
